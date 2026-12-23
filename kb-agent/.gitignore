@@ -1,0 +1,5 @@
+.env
+.venv/
+chroma_data/
+traces/
+__pycache__/
